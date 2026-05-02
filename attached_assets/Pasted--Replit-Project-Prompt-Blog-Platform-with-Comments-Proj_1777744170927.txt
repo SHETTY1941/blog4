@@ -1,0 +1,182 @@
+# Replit Project Prompt: Blog Platform with Comments
+
+## Project Title:
+
+**Full-Stack Blog Platform with User Authentication and Comments**
+
+## Objective:
+
+Build a responsive full-stack blogging platform where users can register, log in, create and manage blog posts, and interact through comments. The platform should include secure authentication, RESTful APIs, and database integration.
+
+---
+
+## Core Features:
+
+### User Authentication:
+
+* User registration with validation
+* Secure login/logout system
+* Password hashing using bcrypt
+* Session or JWT-based authentication
+* Role-based permissions (Admin/User optional)
+* Protected routes for authorized users only
+
+---
+
+### Blog Post Management:
+
+* Create new blog posts
+* Edit existing posts
+* Delete posts
+* View all published posts
+* Individual blog detail page
+* Rich text or markdown support (optional)
+* Author information and timestamps
+
+---
+
+### Comment System:
+
+* Logged-in users can comment on posts
+* Display comments under each blog
+* Delete/edit own comments (optional)
+* Real-time updates optional
+
+---
+
+### Backend Requirements:
+
+* RESTful API architecture
+* CRUD operations for:
+
+  * Users
+  * Blog posts
+  * Comments
+* Input validation
+* Error handling
+* Authentication middleware
+
+---
+
+### Database Integration:
+
+Use one of:
+
+* MongoDB
+* MySQL
+* PostgreSQL
+
+Store:
+
+* User profiles
+* Blog posts
+* Comments
+* Authentication data
+
+---
+
+### Frontend Requirements:
+
+* Responsive UI for desktop and mobile
+* Pages:
+
+  * Home
+  * Register
+  * Login
+  * Dashboard
+  * Create/Edit Post
+  * Blog Details
+* Clean navigation bar
+* Search or category filter (optional)
+
+---
+
+## Recommended Tech Stack:
+
+### Frontend:
+
+* React.js / Next.js
+* Tailwind CSS or Bootstrap
+
+### Backend:
+
+* Node.js
+* Express.js
+
+### Database:
+
+* MongoDB with Mongoose (recommended for beginners)
+
+### Authentication:
+
+* JWT or Express Sessions
+* bcrypt
+
+---
+
+## Folder Structure Suggestion:
+
+blog-platform/
+│
+├── client/               # Frontend
+│   ├── src/
+│   ├── components/
+│   ├── pages/
+│   └── services/
+│
+├── server/               # Backend
+│   ├── routes/
+│   ├── controllers/
+│   ├── models/
+│   ├── middleware/
+│   └── config/
+│
+├── package.json
+└── README.md
+
+---
+
+## Advanced Features (Optional):
+
+* Like system
+* Categories/tags
+* User profile page
+* Admin dashboard
+* Image uploads for posts
+* SEO optimization
+* Dark mode
+* Notifications
+
+---
+
+## Deployment:
+
+Prepare for deployment using:
+
+* Frontend: Vercel / Netlify
+* Backend: Render / Railway
+* Database: MongoDB Atlas / Supabase
+
+---
+
+## Expected Learning Outcomes:
+
+* Full-stack application architecture
+* Authentication systems
+* CRUD operations
+* REST API development
+* Database relationships
+* User-generated content management
+* Deployment workflows
+
+---
+
+## Final Goal:
+
+Create a production-style blogging platform that demonstrates:
+
+* Secure authentication
+* Dynamic content creation
+* User interaction through comments
+* Modern responsive design
+* Scalable backend structure
